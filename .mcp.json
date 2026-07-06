@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "iron-insight": {
+      "command": "/Users/rithish/IronInsight/.venv/bin/python",
+      "args": ["/Users/rithish/IronInsight/mcp_server.py"],
+      "env": {
+        "IRON_INSIGHT_DB": "/Users/rithish/IronInsight/iron_insight.db"
+      }
+    }
+  }
+}
